@@ -12,17 +12,6 @@ import { motion } from "motion/react";
 const Projects = () => {
   const projects = [
     {
-      title: "MG Drive",
-      description: "Interactive 3D automotive experience built with React, Three.js and React Three Fiber. Includes configurable vehicles, camera controls, lighting, materials and animated vehicle parts.",
-      tags: ["React", "Three.js", "React Three Fiber", "Vite", "Zustand"],
-      github: "https://github.com/RealKazbek/Car",
-      live: "https://realkazbek.github.io/Car/",
-      image: "/projects/car.png",
-      imageMode: "landscape",
-      date: "Completed",
-      status: "completed",
-    },
-    {
       title: "TerraCon",
       description: "Commercial website and Telegram communication system for TerraCon. Built as a real client-facing project with production deployment and direct Telegram integration.",
       tags: ["Web Development", "Telegram", "Production Deployment"],
@@ -30,17 +19,6 @@ const Projects = () => {
       live: "https://t.me/terracon_manager_bot",
       image: "/projects/terracon.png",
       imageMode: "landscape",
-      date: "Completed",
-      status: "completed",
-    },
-    {
-      title: "Telegram Assistant",
-      description: "Personal Telegram assistant that handles incoming messages, keeps conversation context, supports delayed smart replies and works in Russian, Kazakh and English.",
-      tags: ["Python", "Telegram API", "Automation", "AI"],
-      github: "https://t.me/RealKazbekBot",
-      live: "https://t.me/RealKazbek",
-      image: "/projects/assistant.jpeg",
-      imageMode: "portrait",
       date: "Completed",
       status: "completed",
     },
@@ -206,7 +184,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                     >
                       <Github className="mr-2 h-4 w-4" />
-                      {project.title === "TerraCon" || project.title === "Telegram Assistant" ? "Open" : "View Code"}
+                      {project.title === "TerraCon" ? "Open" : "View Code"}
                       <ArrowUpRight className="ml-1 h-3 w-3 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   </Button>
@@ -224,7 +202,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                     >
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      {project.title === "TerraCon" || project.title === "Telegram Assistant" ? "Secondary" : "Live Demo"}
+                      {project.title === "TerraCon" ? "Secondary" : "Live Demo"}
                       <ArrowUpRight className="ml-1 h-3 w-3 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   </Button>
