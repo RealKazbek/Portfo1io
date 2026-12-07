@@ -28,7 +28,7 @@ const Projects = () => {
       tags: ["Web Development", "Node.js", "Telegram", "Production Deployment"],
       github: "",
       live: "https://orle.kz",
-      image: "",
+      image: "/projects/orle.png",
       imageMode: "landscape",
       date: "2026 – Present",
       status: "active",
