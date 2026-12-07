@@ -23,6 +23,17 @@ const Projects = () => {
       status: "completed",
     },
     {
+      title: "ÖRLE Studio",
+      description: "Digital agency co-founded by me, focused on websites and digital solutions for businesses in Kazakhstan. I lead full-stack development, technical architecture, and production deployment.",
+      tags: ["Web Development", "Node.js", "Telegram", "Production Deployment"],
+      github: "",
+      live: "https://orle.kz",
+      image: "",
+      imageMode: "landscape",
+      date: "2026 – Present",
+      status: "active",
+    },
+    {
       title: "Personal Portfolio",
       description: "My personal developer portfolio showcasing commercial projects, experiments, technologies and contact information.",
       tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
@@ -39,6 +50,7 @@ const Projects = () => {
     "Next.js": "bg-blue-500/10 text-blue-600 border-blue-500/30",
     "Three.js": "bg-violet-500/10 text-violet-600 border-violet-500/30",
     "React Three Fiber": "bg-violet-500/10 text-violet-600 border-violet-500/30",
+    "Node.js": "bg-green-500/10 text-green-600 border-green-500/30",
     Vite: "bg-purple-500/10 text-purple-600 border-purple-500/30",
     Zustand: "bg-orange-500/10 text-orange-600 border-orange-500/30",
     "Web Development": "bg-blue-500/10 text-blue-600 border-blue-500/30",
@@ -171,6 +183,7 @@ const Projects = () => {
 
                 {/*  Buttons */}
                 <div className="flex flex-wrap gap-3">
+                  {project.github && (
                   <Button
                     asChild
                     variant="default"
@@ -188,6 +201,7 @@ const Projects = () => {
                       <ArrowUpRight className="ml-1 h-3 w-3 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   </Button>
+                  )}
 
                   <Button
                     asChild
@@ -202,7 +216,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                     >
                       <ExternalLink className="mr-2 h-4 w-4" />
-                      {project.title === "TerraCon" ? "Secondary" : "Live Demo"}
+                      {project.title === "TerraCon" ? "Secondary" : project.title === "ÖRLE Studio" ? "Visit Website" : "Live Demo"}
                       <ArrowUpRight className="ml-1 h-3 w-3 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   </Button>
