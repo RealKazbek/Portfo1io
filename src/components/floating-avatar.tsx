@@ -24,18 +24,17 @@ const FloatingAvatar = () => {
       setIsVisible(false);
       return;
     }
-    const el = document.querySelector(".portfolio-container");
     const handleScroll = () => {
-      const scrolled = el?.scrollTop ?? 0;
+      const scrolled = window.scrollY;
 
       if (!isVisible) {
         setIsVisible(scrolled > window.innerHeight * 2 && !isDismissed);
       }
     };
 
-    el?.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
-    return () => el?.removeEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, [isDismissed, pathname, isVisible]);
 
   const handleDismiss = () => {

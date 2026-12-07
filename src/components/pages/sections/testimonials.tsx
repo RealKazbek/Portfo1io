@@ -184,7 +184,7 @@ export const Testimonials: React.FC = () => {
     <SectionHeading
       text="WHAT I CAN BUILD"
       id="testimonials"
-      className="h-[600px] overflow-hidden"
+      className="h-[600px] overflow-clip [overflow-anchor:none]"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(0,0,0,.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(0,0,0,.06)_1px,transparent_1px)] [mask-image:linear-gradient(to_bottom,black,transparent_85%)] bg-[size:18px_18px] dark:bg-[linear-gradient(to_right,rgba(255,255,255,.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,.06)_1px,transparent_1px)]" />

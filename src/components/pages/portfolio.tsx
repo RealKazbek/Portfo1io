@@ -15,7 +15,7 @@ import env from "@/config/env";
 const PortfolioPage = () => {
   return (
     <>
-      <div className="no-scrollbar portfolio-container relative size-full overflow-y-scroll">
+      <div className="portfolio-container relative min-h-screen w-full overflow-x-clip">
         <BackgroundNoise className="z-50" />
 
         <div className="h-screen">

@@ -175,7 +175,7 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50 !scroll-smooth;
+    @apply border-border outline-ring/50;
   }
   html,
   body {
@@ -183,6 +183,20 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+
+  /* Use the document as the only scroll container on the portfolio route. */
+  html:has(.portfolio-container) {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+  html:has(.portfolio-container)::-webkit-scrollbar {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html:has(.portfolio-container) {
+      scroll-behavior: auto;
+    }
   }
 
   h1,
